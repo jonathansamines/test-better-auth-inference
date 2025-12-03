@@ -1,0 +1,15 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    "module": "nodenext",
+    "target": "esnext",
+    "types": [],
+    // For nodejs:
+    "lib": ["esnext", "dom"],
+    "noEmit": true,
+    "skipLibCheck": true,
+  },
+  "include": ["*.ts"]
+}
